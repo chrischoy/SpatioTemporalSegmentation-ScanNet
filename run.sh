@@ -61,6 +61,6 @@ time python -W ignore main.py \
     $3 2>&1 | tee -a "$LOG"
 
 time python -W ignore main.py \
-    --test_config $OUT_PATH/config.json \
+    --test_config $OUTPATH/config.json \
     --weights $OUTPATH/weights.pth \
     $3 2>&1 | tee -a "$LOG"
